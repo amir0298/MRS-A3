@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="gradRed" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#801548" />
+      <stop offset="50%" stop-color="#C2225B" />
+      <stop offset="100%" stop-color="#E84A74" />
+    </linearGradient>
+    
+    <linearGradient id="gradOrange" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D94921" />
+      <stop offset="50%" stop-color="#F28522" />
+      <stop offset="100%" stop-color="#FBD64A" />
+    </linearGradient>
+
+    <linearGradient id="gradCyan" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#148D99" />
+      <stop offset="50%" stop-color="#34BDB2" />
+      <stop offset="100%" stop-color="#86E0CD" />
+    </linearGradient>
+
+    <linearGradient id="gradDarkBlue" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#125175" />
+      <stop offset="50%" stop-color="#1F83A6" />
+      <stop offset="100%" stop-color="#3AB3CE" />
+    </linearGradient>
+
+    <g id="sparkle">
+      <path d="M 0 -20 Q 3 -4 20 0 Q 3 4 0 20 Q -3 4 -20 0 Q -3 -4 0 -20 Z" />
+    </g>
+  </defs>
+
+  <g transform="translate(0, 50)">
+    <path d="M 120,450 C 180,310 350,280 500,280 C 350,300 220,360 120,450 Z" fill="url(#gradRed)" />
+    
+    <path d="M 130,465 C 220,340 420,285 600,285 C 420,315 270,390 130,465 Z" fill="url(#gradOrange)" />
+
+    <path d="M 160,465 C 320,370 520,320 700,230 C 530,360 380,415 160,465 Z" fill="url(#gradCyan)" />
+
+    <path d="M 230,460 C 420,400 620,350 740,210 C 620,390 460,440 230,460 Z" fill="url(#gradDarkBlue)" />
+  </g>
+
+  <g transform="translate(420, 240) scale(0.8)">
+    <use href="#sparkle" fill="#F47B25" />
+  </g>
+  
+  <g transform="translate(500, 180) scale(1.4)">
+    <use href="#sparkle" fill="#C92962" />
+  </g>
+  
+  <g transform="translate(570, 245) scale(0.9)">
+    <use href="#sparkle" fill="#FAC53C" />
+  </g>
+  
+  <g transform="translate(640, 180) scale(1.2)">
+    <use href="#sparkle" fill="#4AC7BA" />
+  </g>
+
+</svg>
