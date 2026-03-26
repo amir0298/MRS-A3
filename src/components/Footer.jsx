@@ -64,7 +64,7 @@ export default function Footer() {
 
       <div className="container footerBottom">
         <span className="muted">© {new Date().getFullYear()} App Store</span>
-        <span className="muted">Designed & built for Mission A3</span>
+        <span className="muted">Designed & built for FHAAAAAAAA COrporation</span>
       </div>
     </footer>
   )
